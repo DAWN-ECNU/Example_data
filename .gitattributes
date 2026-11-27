@@ -1,3 +1,5 @@
 # Keep the bytes used by the sample and boundary provenance manifests.
 weibo_sample_4pct.csv -text
 shanghai_boundary_2025.geojson -text
+china_talent_od_sample_10pct.csv -text
+china_talent_cities_sample_10pct.csv -text
