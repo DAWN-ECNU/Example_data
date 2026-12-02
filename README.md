@@ -2,6 +2,12 @@
 
 课程示例数据。文件的来源、年份和许可应按各数据项分别核对。
 
+## 美国本土相连地区县级边界（2024）
+
+[`us_conus_counties_2024.geojson`](us_conus_counties_2024.geojson) 用于课程第七章。含美国本土相连的 48 个州及华盛顿特区的 3,109 个县和县级等同单元。边界取自美国人口普查局 2024 年 1:500,000 制图边界，转为 WGS 84 经纬度，无额外几何简化。[官方边界说明](https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html) · [原始 Shapefile ZIP](https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip)
+
+保留 `GEOID`（五位字符型县级代码，含前导零）和 `NAME`（县级单元名及州名）。以 `GEOID` 与同版 ACS 数据连接。文件只含边界和识别字段，覆盖第七章后续聚类中因收入估计缺失而排除的 De Baca 县（`35011`）。源制图边界为美国政府公共领域数据。来源署名为 U.S. Census Bureau，课程对源文件做了选区、字段整理与格式转换。
+
 ## 2020 年县级常住人口
 
 `china_county_population_2020.csv` 从 [Lei Dong 团队的第七次人口普查年鉴整理表](https://github.com/leiii/census)提取县级及四个不设区地级市的区划代码、名称和常住人口，共 2,947 条。`china_sansha_population_2020.csv` 从同一工作表提取三沙市总数及西沙、南沙、中沙三个分项，共 4 条；原表中三个分项没有六位县级代码，因此单独保存，用于课堂地图脚本核对。原项目采用 MIT License；许可文本见 [`licenses/leiii-census-MIT.txt`](licenses/leiii-census-MIT.txt)。
